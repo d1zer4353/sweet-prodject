@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="style.css">
+<title>Diamond Sweet</title>
+</head>
+<body>
+<div class="page-shell">
+  <div class="topbar">
+    <div class="brand-card">
+      <div class="brand-title">💎 Diamond Sweet</div>
+      <div class="brand-subtitle">Premium casino slot experience • tumble • bombs • free spins</div>
+      <div id="bonusBadge" class="bonus-badge" style="display:none">BONUS MODE</div>
+    </div>
+
+    <div class="hud-card">
+      <div class="hud-pill">
+        <div class="hud-label">Balance</div>
+        <div id="balanceView" class="hud-value">$0.00</div>
+      </div>
+      <div class="hud-pill">
+        <div class="hud-label">Jackpot</div>
+        <div id="jackpotView" class="hud-value gold">$0.00</div>
+      </div>
+      <div class="hud-pill">
+        <div class="hud-label">Free Spins</div>
+        <div id="freeSpinsView" class="hud-value green">0</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slot-frame">
+    <div class="reels">
+      <div class="reel-window"><div class="reel-strip" id="reel0"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel1"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel2"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel3"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel4"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel5"></div></div>
+    </div>
+  </div>
+
+  <div class="info-row">
+    <div class="control-card">
+      <div class="section-title">Bet selection</div>
+      <div id="bets" class="buttons"></div>
+      <div class="buttons">
+        <button onclick="spin()">SPIN</button>
+        <button onclick="buyBonus()">BUY BONUS x50</button>
+        <button id="turboBtn" class="turbo-btn" onclick="toggleTurbo()">TURBO OFF</button>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <div class="section-title">Game info</div>
+      <div class="hud-mini">
+        <span>6x5 grid</span>
+        <span>•</span>
+        <span>Cluster pays 8+</span>
+        <span>•</span>
+        <span>Bomb multipliers</span>
+      </div>
+      <div class="buttons" style="margin-top:16px">
+        <button onclick="toggleFAQ()">PAYTABLE</button>
+      </div>
+      <div id="faq" style="display:none; margin-top:12px; color:var(--muted); line-height:1.6;">
+        <div>🍉 8+ = x5</div>
+        <div>🍓 8+ = x6</div>
+        <div>🍇 8+ = x7</div>
+        <div>🍌 8+ = x8</div>
+        <div>🍎 8+ = x10</div>
+        <div>💎 8+ = x15</div>
+        <div>4+ ⭐ = FREE SPINS</div>
+        <div>BUY BONUS = 10 Free Spins</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="balance" style="display:none">Balance: 0</div>
+  <div id="jackpot" style="display:none">Jackpot: 0</div>
+  <div id="freeSpins" style="display:none">Free Spins: 0</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

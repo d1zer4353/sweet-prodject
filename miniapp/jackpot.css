@@ -1,0 +1,45 @@
+
+.jackpot-overlay{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:rgba(8,10,24,.82);
+  z-index:10001;
+  animation:fade .18s ease;
+}
+
+.jackpot-box{
+  text-align:center;
+  padding:28px 32px;
+  border-radius:28px;
+  background:linear-gradient(180deg, rgba(35,24,10,.96), rgba(24,16,8,.96));
+  border:2px solid #ffd369;
+  box-shadow:0 0 40px rgba(255,211,105,.35);
+}
+
+.jackpot-title{
+  font-size:66px;
+  font-weight:900;
+  color:#ffd369;
+  text-shadow:0 0 28px rgba(255,211,105,.65);
+}
+
+.jackpot-amount{
+  margin-top:12px;
+  font-size:54px;
+  font-weight:900;
+  color:#fff;
+}
+
+.jackpot-sub{
+  margin-top:8px;
+  font-size:18px;
+  color:#e6d5a8;
+}
+
+@keyframes fade{
+  from{opacity:0}
+  to{opacity:1}
+}
